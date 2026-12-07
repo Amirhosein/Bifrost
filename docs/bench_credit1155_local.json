@@ -1,0 +1,144 @@
+{
+  "generatedAt": "2026-11-30T02:49:08.905Z",
+  "network": "hardhat (prague, EIP-2537)",
+  "assumptions": {
+    "ethUsd": 2071.03,
+    "l1Gwei": [
+      0.5,
+      2,
+      10
+    ],
+    "arbitrumEffectiveGwei": 0.0313,
+    "note": "Arbitrum column is execution gas only; it excludes the L1 data component."
+  },
+  "rows": [
+    {
+      "design": "ERC-1155",
+      "operation": "deploy verifier (L = 7)",
+      "gasUsed": "2366744",
+      "usdEthereum@0.5gwei": 2.4508,
+      "usdEthereum@2gwei": 9.8032,
+      "usdEthereum@10gwei": 49.016,
+      "usdArbitrumExecution": 0.15342
+    },
+    {
+      "design": "ERC-1155",
+      "operation": "deploy GreenCredit1155",
+      "gasUsed": "3038760",
+      "usdEthereum@0.5gwei": 3.1467,
+      "usdEthereum@2gwei": 12.5867,
+      "usdEthereum@10gwei": 62.9336,
+      "usdArbitrumExecution": 0.19698
+    },
+    {
+      "design": "ERC-1155",
+      "operation": "mintBound to a fresh address (L = 7, 4 disclosed)",
+      "gasUsed": "375442",
+      "calldataBytes": 900,
+      "usdEthereum@0.5gwei": 0.3888,
+      "usdEthereum@2gwei": 1.5551,
+      "usdEthereum@10gwei": 7.7755,
+      "usdArbitrumExecution": 0.02434
+    },
+    {
+      "design": "ERC-1155",
+      "operation": "mintBound to an address that already holds the class",
+      "gasUsed": "358312",
+      "calldataBytes": 900,
+      "usdEthereum@0.5gwei": 0.371,
+      "usdEthereum@2gwei": 1.4841,
+      "usdEthereum@10gwei": 7.4207,
+      "usdArbitrumExecution": 0.02323
+    },
+    {
+      "design": "ERC-1155",
+      "operation": "safeTransferFrom, 3 MWh to a fresh address",
+      "gasUsed": "57486",
+      "calldataBytes": 196,
+      "usdEthereum@0.5gwei": 0.0595,
+      "usdEthereum@2gwei": 0.2381,
+      "usdEthereum@10gwei": 1.1906,
+      "usdArbitrumExecution": 0.00373
+    },
+    {
+      "design": "ERC-1155",
+      "operation": "safeBatchTransferFrom, two classes to a fresh address",
+      "gasUsed": "89567",
+      "calldataBytes": 388,
+      "usdEthereum@0.5gwei": 0.0927,
+      "usdEthereum@2gwei": 0.371,
+      "usdEthereum@10gwei": 1.855,
+      "usdArbitrumExecution": 0.00581
+    },
+    {
+      "design": "ERC-1155",
+      "operation": "retire 2 MWh (burn + receipt NFT; first retirement)",
+      "gasUsed": "129779",
+      "calldataBytes": 164,
+      "usdEthereum@0.5gwei": 0.1344,
+      "usdEthereum@2gwei": 0.5376,
+      "usdEthereum@10gwei": 2.6878,
+      "usdArbitrumExecution": 0.00841
+    },
+    {
+      "design": "ERC-1155",
+      "operation": "claim in the program's claim contract",
+      "gasUsed": "59315",
+      "calldataBytes": 100,
+      "usdEthereum@0.5gwei": 0.0614,
+      "usdEthereum@2gwei": 0.2457,
+      "usdEthereum@10gwei": 1.2284,
+      "usdArbitrumExecution": 0.00384
+    },
+    {
+      "design": "ERC-1155",
+      "operation": "retire 1 MWh (a later retirement)",
+      "gasUsed": "112679",
+      "calldataBytes": 164,
+      "usdEthereum@0.5gwei": 0.1167,
+      "usdEthereum@2gwei": 0.4667,
+      "usdEthereum@10gwei": 2.3336,
+      "usdArbitrumExecution": 0.0073
+    },
+    {
+      "design": "ERC-1155",
+      "operation": "withdrawRetirement (RA, with the program's signature)",
+      "gasUsed": "55176",
+      "calldataBytes": 260,
+      "usdEthereum@0.5gwei": 0.0571,
+      "usdEthereum@2gwei": 0.2285,
+      "usdEthereum@10gwei": 1.1427,
+      "usdArbitrumExecution": 0.00358
+    },
+    {
+      "design": "ERC-1155",
+      "operation": "forceRetire 1 MWh (RA)",
+      "gasUsed": "86487",
+      "calldataBytes": 132,
+      "usdEthereum@0.5gwei": 0.0896,
+      "usdEthereum@2gwei": 0.3582,
+      "usdEthereum@10gwei": 1.7912,
+      "usdArbitrumExecution": 0.00561
+    },
+    {
+      "design": "ERC-20 baseline",
+      "operation": "mintBound to a fresh address (L = 8, 5 disclosed)",
+      "gasUsed": "393782",
+      "calldataBytes": 932,
+      "usdEthereum@0.5gwei": 0.4078,
+      "usdEthereum@2gwei": 1.6311,
+      "usdEthereum@10gwei": 8.1553,
+      "usdArbitrumExecution": 0.02553
+    },
+    {
+      "design": "ERC-20 baseline",
+      "operation": "transfer to a fresh address",
+      "gasUsed": "51568",
+      "calldataBytes": 68,
+      "usdEthereum@0.5gwei": 0.0534,
+      "usdEthereum@2gwei": 0.2136,
+      "usdEthereum@10gwei": 1.068,
+      "usdArbitrumExecution": 0.00334
+    }
+  ]
+}
